@@ -1,0 +1,122 @@
+{
+    "dataset": {
+        "counts": [
+            {
+                "split": "train",
+                "images": 832,
+                "labels": 832
+            },
+            {
+                "split": "valid",
+                "images": 156,
+                "labels": 156
+            },
+            {
+                "split": "test",
+                "images": 52,
+                "labels": 52
+            }
+        ],
+        "bbox_statistics": [
+            {
+                "split": "test",
+                "objects": 119,
+                "mean_width": 0.35307904411764707,
+                "mean_height": 0.456374737394958,
+                "mean_area": 0.2774540902786896,
+                "median_area": 0.044647216796875
+            },
+            {
+                "split": "train",
+                "objects": 1879,
+                "mean_width": 0.36135535856838746,
+                "mean_height": 0.4721169837679617,
+                "mean_area": 0.27917297915488626,
+                "median_area": 0.07529907226562499
+            },
+            {
+                "split": "valid",
+                "objects": 343,
+                "mean_width": 0.37113247084548107,
+                "mean_height": 0.49038356413994166,
+                "mean_area": 0.29120086580949345,
+                "median_area": 0.10862609863281249
+            }
+        ]
+    },
+    "model_comparison": [
+        {
+            "experiment": "rtdetr_l_transformer",
+            "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\rtdetr_l_transformer\\weights\\best.pt",
+            "mAP50": 0.606086511395646,
+            "mAP50_95": 0.37163026617384864,
+            "precision": 0.6695670882628587,
+            "recall": 0.6395432489935865,
+            "f1": 0.6542108767044501,
+            "model": "rtdetr-l.pt",
+            "type": "rtdetr",
+            "training_time_sec": 23223.28750538826
+        },
+        {
+            "experiment": "yolo11s_modern",
+            "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\yolo11s_modern\\weights\\best.pt",
+            "mAP50": 0.504011814452288,
+            "mAP50_95": 0.2863437279722906,
+            "precision": 0.5517788021739854,
+            "recall": 0.47717010301388313,
+            "f1": 0.5117695277012422,
+            "model": "yolo11s.pt",
+            "type": "yolo",
+            "training_time_sec": 0.0
+        },
+        {
+            "experiment": "yolov8n_baseline",
+            "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\yolov8n_baseline\\weights\\best.pt",
+            "mAP50": 0.4648342836195449,
+            "mAP50_95": 0.2772339165071932,
+            "precision": 0.788160902355267,
+            "recall": 0.4684877146997268,
+            "f1": 0.5876641961085332,
+            "model": "yolov8n.pt",
+            "type": "yolo",
+            "training_time_sec": 0.0
+        },
+        {
+            "experiment": "yolo11n_modern",
+            "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\yolo11n_modern\\weights\\best.pt",
+            "mAP50": 0.4434594578467403,
+            "mAP50_95": 0.2628898074416503,
+            "precision": 0.8098518929971076,
+            "recall": 0.4399597481539704,
+            "f1": 0.5701694925353457,
+            "model": "yolo11n.pt",
+            "type": "yolo",
+            "training_time_sec": 0.0
+        },
+        {
+            "experiment": "yolov8s_medium",
+            "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\yolov8s_medium\\weights\\best.pt",
+            "mAP50": 0.5243435627073868,
+            "mAP50_95": 0.26245070118084823,
+            "precision": 0.4708674195638369,
+            "recall": 0.5642670388695696,
+            "f1": 0.5133535302899159,
+            "model": "yolov8s.pt",
+            "type": "yolo",
+            "training_time_sec": 0.0
+        }
+    ],
+    "hyperparameter_experiments": [],
+    "best_model": {
+        "experiment": "rtdetr_l_transformer",
+        "weights_path": "C:\\Users\\Kovto\\OneDrive\\Desktop\\1_cigarettes\\runs\\detect\\rtdetr_l_transformer\\weights\\best.pt",
+        "mAP50": 0.606086511395646,
+        "mAP50_95": 0.37163026617384864,
+        "precision": 0.6695670882628587,
+        "recall": 0.6395432489935865,
+        "f1": 0.6542108767044501,
+        "model": "rtdetr-l.pt",
+        "type": "rtdetr",
+        "training_time_sec": 23223.28750538826
+    }
+}

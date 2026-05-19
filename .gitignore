@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ENV/
+
+# Веса моделей
+*.pt
+*.pth
+
+# Эксперименты и логи
+runs/
+runs_test/
+
+# Изображения датасета
+train/
+valid/
+test/
+data/
+
+# Другое
+.vscode/
+.idea/
+*.log

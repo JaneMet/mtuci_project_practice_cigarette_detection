@@ -1,0 +1,11 @@
+project_dir: "."
+dataset_dir: "."
+data_yaml: "data.yaml"
+
+splits:
+  train: "train"
+  valid: "valid"
+  test: "test"
+
+class_names:
+  0: "cigarette"

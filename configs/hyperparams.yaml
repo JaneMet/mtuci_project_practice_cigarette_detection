@@ -1,0 +1,21 @@
+hyperparameter_search:
+  enabled: false
+
+  experiments:
+    - name: "lr_001_img640"
+      lr0: 0.001
+      imgsz: 640
+      batch: 4
+      epochs: 2
+
+    - name: "lr_0005_img640"
+      lr0: 0.0005
+      imgsz: 640
+      batch: 4
+      epochs: 2
+
+    - name: "lr_001_img512"
+      lr0: 0.001
+      imgsz: 512
+      batch: 4
+      epochs: 2

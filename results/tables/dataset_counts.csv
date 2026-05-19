@@ -1,0 +1,4 @@
+﻿split,images,labels
+train,832,832
+valid,156,156
+test,52,52

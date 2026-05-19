@@ -1,0 +1,6 @@
+﻿experiment,weights_path,mAP50,mAP50_95,precision,recall,f1,model,type,training_time_sec
+rtdetr_l_transformer,C:\Users\Kovto\OneDrive\Desktop\1_cigarettes\runs\detect\rtdetr_l_transformer\weights\best.pt,0.606086511395646,0.37163026617384864,0.6695670882628587,0.6395432489935865,0.6542108767044501,rtdetr-l.pt,rtdetr,23223.28750538826
+yolo11s_modern,C:\Users\Kovto\OneDrive\Desktop\1_cigarettes\runs\detect\yolo11s_modern\weights\best.pt,0.504011814452288,0.2863437279722906,0.5517788021739854,0.47717010301388313,0.5117695277012422,yolo11s.pt,yolo,0.0
+yolov8n_baseline,C:\Users\Kovto\OneDrive\Desktop\1_cigarettes\runs\detect\yolov8n_baseline\weights\best.pt,0.4648342836195449,0.2772339165071932,0.788160902355267,0.4684877146997268,0.5876641961085332,yolov8n.pt,yolo,0.0
+yolo11n_modern,C:\Users\Kovto\OneDrive\Desktop\1_cigarettes\runs\detect\yolo11n_modern\weights\best.pt,0.4434594578467403,0.2628898074416503,0.8098518929971076,0.4399597481539704,0.5701694925353457,yolo11n.pt,yolo,0.0
+yolov8s_medium,C:\Users\Kovto\OneDrive\Desktop\1_cigarettes\runs\detect\yolov8s_medium\weights\best.pt,0.5243435627073868,0.26245070118084823,0.4708674195638369,0.5642670388695696,0.5133535302899159,yolov8s.pt,yolo,0.0

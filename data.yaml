@@ -1,0 +1,10 @@
+path: C:\Users\Kovto\OneDrive\Desktop\1_cigarettes
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: Cigarette
+  1: 'null'
+  2: Person
+  3: Smoke
+  4: Vape

@@ -1,0 +1,30 @@
+seed: 42
+require_gpu: false
+
+paths:
+  results_dir: "results_rtdetr_test"
+  figures_dir: "results_rtdetr_test/figures"
+  tables_dir: "results_rtdetr_test/tables"
+  predictions_dir: "results_rtdetr_test/predictions"
+  runs_dir: "runs_test"
+
+train:
+  epochs: 3
+  imgsz: 640
+  batch: 2
+  patience: 2
+  workers: 0
+  optimizer: "AdamW"
+  lr0: 0.0005
+  lrf: 0.01
+  weight_decay: 0.0005
+  plots: true
+
+models:
+  - name: "rtdetr_l_transformer_lr0005_bs2_ep3"
+    weights: "rtdetr-l.pt"
+    type: "rtdetr"
+
+prediction:
+  conf: 0.25
+  max_images: 12

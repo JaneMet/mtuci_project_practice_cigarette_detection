@@ -1,0 +1,44 @@
+seed: 42
+require_gpu: false
+
+paths:
+  figures_dir: results/figures
+  tables_dir: results/tables
+  predictions_dir: results/predictions
+  runs_dir: runs
+  results_dir: results
+
+train:
+  epochs: 2
+  imgsz: 640
+  batch: 4
+  patience: 2
+  workers: 0
+  optimizer: "auto"
+  lr0: 0.001
+  plots: true
+
+models:
+  - name: "yolov8n_baseline"
+    weights: "yolov8n.pt"
+    type: "yolo"
+
+  - name: "yolov8s_medium"
+    weights: "yolov8s.pt"
+    type: "yolo"
+
+  - name: "yolo11n_modern"
+    weights: "yolo11n.pt"
+    type: "yolo"
+
+  - name: "yolo11s_modern"
+    weights: "yolo11s.pt"
+    type: "yolo"
+
+  - name: "rtdetr_l_transformer"
+    weights: "rtdetr-l.pt"
+    type: "rtdetr"
+
+prediction:
+  conf: 0.25
+  max_images: 12
